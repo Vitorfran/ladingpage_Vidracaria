@@ -1,29 +1,28 @@
-
-# 🌟 Vidraçaria Grande Serra - Website Responsivo
+# 🌟 Vidraçaria Grande Serra - Responsive Website
 
 URL: https://vidracariagrandeserra.com.br/
 
-Este é o site oficial da **Vidraçaria Grande Serra**, desenvolvido com foco em apresentar os serviços da empresa de forma moderna, profissional e acessível em qualquer dispositivo (computador, tablet ou celular).
+This is the official website of **Vidraçaria Grande Serra**, developed with a focus on presenting the company's services in a modern, professional, and accessible way on any device (computer, tablet, or mobile phone).
 
-## 🔧 Tecnologias Utilizadas
+## 🔧 Technologies Used
 
 - **HTML5**
 - **CSS3**
 - **Bootstrap 5**
 - **JavaScript**
-- **Google Fonts** (fontes profissionais e elegantes)
+- **Google Fonts** (professional and elegant fonts)
 
-## 🧩 Funcionalidades
+## 🧩 Features
 
-- Layout 100% responsivo
-- Barra de navegação fixa com menu mobile
-- Carrossel de imagens com transições suaves
-- Seções com rolagem suave (smooth scroll)
-- Formulário de contato para orçamentos
-- Rodapé com informações de contato
-- Estética profissional com fontes modernas
+- 100% responsive layout
+- Fixed navigation bar with mobile menu
+- Image carousel with smooth transitions
+- Sections with smooth scrolling
+- Contact form for quotes
+- Footer with contact information
+- Professional aesthetic with modern fonts
 
-## 📁 Estrutura do Projeto
+## 📁 Project Structure
 
 ```
 📂 grande-serra-site
@@ -33,28 +32,28 @@ Este é o site oficial da **Vidraçaria Grande Serra**, desenvolvido com foco em
 ├── js/
 │   └── script.js
 ├── img/
-│   └── (imagens utilizadas no site)
+│   └── (images used on the site)
 └── README.md
 ```
 
-## 🖼️ Fontes Utilizadas
+## 🖼️ Fonts Used
 
-- **Poppins** – usada em títulos e botões
-- **Roboto** – para parágrafos e descrições
-Ambas são fontes profissionais do Google Fonts que transmitem seriedade e modernidade.
+- **Poppins** – used in headings and buttons
+- **Roboto** – for paragraphs and descriptions
+Both are professional Google Fonts that convey seriousness and modernity.
 
-## 📱 Responsividade
+## 📱 Responsiveness
 
-O site se adapta perfeitamente a qualquer dispositivo. O menu se transforma em um botão “hambúrguer” em telas pequenas e todas as seções possuem espaçamento e fontes ajustadas para uma boa leitura no celular.
+The site adapts perfectly to any device. The menu transforms into a “hamburger” button on small screens, and all sections have spacing and fonts adjusted for comfortable reading on mobile.
 
 
-## 💼 Desenvolvedor
+## 💼 Developer
 
 **Vitor oliveira**  
-Desenvolvedor de software | Técnico em Desenvolvimento de Sistemas  
-📧 contato: [vitorpoizon@gmail.com]  
+Software developer | Systems Development Technician  
+📧 contact: [vitorpoizon@gmail.com]  
 📱 WhatsApp: [(81) 99602-5631]  
 
 ---
 
-🛠️ Projeto desenvolvido sob medida para a **Vidraçaria Grande Serra**, destacando seus serviços e facilitando o contato com os clientes de forma moderna e prática.
+🛠️ Custom-built project for **Vidraçaria Grande Serra**, highlighting its services and making it easier for customers to get in touch in a modern and practical way.
